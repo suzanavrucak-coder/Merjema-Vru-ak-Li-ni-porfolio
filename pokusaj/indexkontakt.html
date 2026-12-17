@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Merjema Vrućak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="zaglavlje">
+        <div class="logo">
+            <span>LIČNI PORTFOLIO</span>
+            <span>Merjema Vrućak</span>
+        </div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="indexblog.html#Blog">Blog</a>
+            <a href="indexkontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="kontakt-stranica">
+        <section class="kontakt">
+            <h1>Kontakt</h1>
+
+            <div class="kontakt-podaci">
+                <h2>Adresa</h2>
+                <p>Nedođija, Sarajevo</p>
+
+                <h2>Telefon</h2>
+                <p>062 061 063</p>
+
+                <h2>E-mail</h2>
+                <p>
+                    <a href="mailto:merjema.vrucak@hotmail.com">
+                        mv@hotmail.com
+                    </a>
+                </p>
+            </div>
+
+            <div class="lokacija">
+                <h2>Moja lokacija</h2>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d152384.37036844212!2d18.218180882837213!3d43.893604869267165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4758cbb1ed719bd1%3A0x562ecda6de87b33e!2sSarajevo!5e1!3m2!1sbs!2sba!4v1797530212295!5m2!1sbs!2sba"
+                    width="600"
+                    height="450"
+                    title="Google mapa lokacije u Sarajevu"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+            </div>
+
+            <section class="kontakt-forma">
+                <h2>Pošaljite poruku</h2>
+                <form>
+                    <fieldset>
+                    <legend>Podaci za kontakt</legend>
+                    <label for="ime">Ime i prezime</label>
+                    <input type="text" id="ime" name="ime" required>
+
+                    <label for="email">E-mail adresa</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefon">Broj telefona</label>
+                    <input type="tel" id="telefon" name="telefon">
+
+                    <label for="tema">Tema poruke</label>
+                    <select id="tema" name="tema" required>
+                        <option value="">Odaberite temu</option>
+                        <option value="saradnja">Saradnja</option>
+                        <option value="projekat">Pitanje o projektu</option>
+                        <option value="drugo">Drugo</option>
+                    </select>
+
+                    <label for="poruka">Poruka</label>
+                    <textarea id="poruka" name="poruka" rows="5" required></textarea>
+
+                    <button type="submit">Pošalji</button>
+                    </fieldset>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-sadrzaj">
+            <strong>Merjema Vrućak</strong>
+            <strong>2026</strong>
+            <nav>
+                <a href="index.html">Početna</a>
+                <a href="indexblog.html#Blog">Blog</a>
+                <a href="indexkontakt.html">Kontakt</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
